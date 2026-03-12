@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>고군분투 리메이크 - 연속 코인 궤적</title>
+    <style>
+        body { background: #222; color: #fff; display: flex; flex-direction: column; align-items: center; font-family: sans-serif; margin: 0; overflow: hidden; }
+        canvas { border: 4px solid #444; background: #87CEEB; margin-top: 20px; cursor: pointer; }
+        .ui { margin-top: 10px; font-size: 18px; font-weight: bold; }
+        .desc { margin-top:10px; color:#aaa; font-size: 14px; }
+        .score-box { color: gold; text-shadow: 2px 2px 0px #000; }
+    </style>
+</head>
+<body>
+    <div class="ui">Level: <span id="level">0</span> | Score: <span id="score" class="score-box">0</span></div>
+    <canvas id="stage" width="640" height="480"></canvas>
+    <div class="desc">클릭: 점프 | 점프 중 클릭 유지: 와이어 발사 (코인 궤적 촘촘하게 수정)</div>
+
+    <script src="game.js"></script>
+</body>
+</html>
